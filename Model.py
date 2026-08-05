@@ -40,7 +40,7 @@ if __name__ == "__main__":
         print("GPU:", torch.cuda.get_device_name(0))
     device= "cuda" if torch.cuda.is_available() else "cpu"
     
-full_data = pd.read_csv('C:/Users/MA201-202101/Desktop/POSTDOC APPLICATION/Second-paper/GitHub/dataset/Other_Renewables_2024-0620255.csv').dropna()
+full_data = pd.read_csv('/Dataset-A.csv').dropna()
 full_data.columns
 d=30
 
@@ -60,8 +60,8 @@ class Config:
     PRED_LEN = 1   
 
     # Data Paths
-    DataA_PATH = 'C:/Users/MA201-202101/Desktop/POSTDOC APPLICATION/Second-paper/GitHub/dataset/Other_Renewables_2024-0620255.csv'
-    DataB_PATH = 'C:/Users/MA201-202101/Desktop/POSTDOC APPLICATION/Second-paper/GitHub/dataset/Other_Renewables_2024-0620255.csv'
+    DataA_PATH = '/Dataset-A.csv'
+    DataB_PATH = '/Dataset-A.csv'
     DataA_PRED_START = training_set_split-PRED_LEN + 1 #### no. days
     DataB_PRED_START = training_set_split-PRED_LEN + 1 #### no. days 
     
